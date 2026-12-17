@@ -1,0 +1,296 @@
+[
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s01_n01.mp3",
+        "lang": "kk",
+        "seconds": 7.536
+      }
+    ],
+    "extra": []
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s02_n01.mp3",
+        "lang": "kk",
+        "seconds": 6.816
+      }
+    ],
+    "extra": [
+      {
+        "file": "voice/lesson01/s02_e01.mp3",
+        "lang": "en",
+        "seconds": 2.784
+      },
+      {
+        "file": "voice/lesson01/s02_e02.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s02_e03.mp3",
+        "lang": "en",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s02_e04.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      }
+    ]
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s03_n01.mp3",
+        "lang": "kk",
+        "seconds": 3.576
+      }
+    ],
+    "extra": [
+      {
+        "file": "voice/lesson01/s03_e01.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s03_e02.mp3",
+        "lang": "en3",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s03_e03.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s03_e04.mp3",
+        "lang": "en3",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s03_e05.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      }
+    ]
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s04_n01.mp3",
+        "lang": "kk",
+        "seconds": 4.68
+      },
+      {
+        "file": "voice/lesson01/s04_n02.mp3",
+        "lang": "en",
+        "seconds": 1.968
+      },
+      {
+        "file": "voice/lesson01/s04_n03.mp3",
+        "lang": "en",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s04_n04.mp3",
+        "lang": "kk",
+        "seconds": 2.04
+      },
+      {
+        "file": "voice/lesson01/s04_n05.mp3",
+        "lang": "en",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s04_n06.mp3",
+        "lang": "kk",
+        "seconds": 6.864
+      }
+    ],
+    "extra": []
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s05_n01.mp3",
+        "lang": "kk",
+        "seconds": 2.256
+      },
+      {
+        "file": "voice/lesson01/s05_n02.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s05_n03.mp3",
+        "lang": "kk",
+        "seconds": 4.92
+      }
+    ],
+    "extra": []
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s06_n01.mp3",
+        "lang": "kk",
+        "seconds": 3.264
+      },
+      {
+        "file": "voice/lesson01/s06_n02.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s06_n03.mp3",
+        "lang": "kk",
+        "seconds": 5.592
+      }
+    ],
+    "extra": []
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s07_n01.mp3",
+        "lang": "kk",
+        "seconds": 2.784
+      },
+      {
+        "file": "voice/lesson01/s07_n02.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s07_n03.mp3",
+        "lang": "kk",
+        "seconds": 2.28
+      }
+    ],
+    "extra": []
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s08_n01.mp3",
+        "lang": "kk",
+        "seconds": 2.808
+      },
+      {
+        "file": "voice/lesson01/s08_n02.mp3",
+        "lang": "en3",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s08_n03.mp3",
+        "lang": "kk",
+        "seconds": 4.416
+      },
+      {
+        "file": "voice/lesson01/s08_n04.mp3",
+        "lang": "en3",
+        "seconds": 1.872
+      }
+    ],
+    "extra": []
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s09_n01.mp3",
+        "lang": "kk",
+        "seconds": 5.28
+      }
+    ],
+    "extra": [
+      {
+        "file": "voice/lesson01/s09_e01.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s09_e02.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s09_e03.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s09_e04.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s09_e05.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      }
+    ]
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s10_n01.mp3",
+        "lang": "kk",
+        "seconds": 5.28
+      }
+    ],
+    "extra": [
+      {
+        "file": "voice/lesson01/s10_e01.mp3",
+        "lang": "en",
+        "seconds": 2.784
+      },
+      {
+        "file": "voice/lesson01/s10_e02.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s10_e03.mp3",
+        "lang": "en",
+        "seconds": 1.872
+      },
+      {
+        "file": "voice/lesson01/s10_e04.mp3",
+        "lang": "en2",
+        "seconds": 1.872
+      }
+    ]
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s11_n01.mp3",
+        "lang": "kk",
+        "seconds": 2.592
+      },
+      {
+        "file": "voice/lesson01/s11_n02.mp3",
+        "lang": "en",
+        "seconds": 8.712
+      },
+      {
+        "file": "voice/lesson01/s11_n03.mp3",
+        "lang": "kk",
+        "seconds": 1.872
+      }
+    ],
+    "extra": []
+  },
+  {
+    "narration": [
+      {
+        "file": "voice/lesson01/s12_n01.mp3",
+        "lang": "kk",
+        "seconds": 5.712
+      }
+    ],
+    "extra": []
+  }
+]

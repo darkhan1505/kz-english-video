@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+.env
+.venv/
+*.log
+
+# full 1080p renders are rebuilt with remotion; the small web versions out/lessonNN.mp4 are kept
+out/Урок*.mp4
